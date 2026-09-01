@@ -75,11 +75,11 @@ export const worldsData = {
     title: "Felhasznált Irodalom", 
     description: "Könyvek listája, melyek felhasználásával készültek a világok.", 
     icon: "📜", 
-    disabled: false,
-    color: "#00634a",
+    disabled: true,
+   {/* color: "#00634a",
     accent: "#ffd700",
     bgGradient: "linear-gradient(135deg, #7a1f2b 0%, #2b0a0d 100%)",
-    mapData: {} // A játékhoz marad, a lessons pedig ment a JSON-be!
+    mapData: {} // A játékhoz marad, a lessons pedig ment a JSON-be!*/}
   },
 
 };
