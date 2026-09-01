@@ -148,10 +148,9 @@ export default function PresentPage() {
 
       {/* 3. SZEKCIÓ: Publikáció (2 kártya egymás mellett) */}
       <section className="portfolio-section">
-        <h3 className="section-heading">Publikációk & Egyetemi Kiadványok</h3>
+        <h3 className="section-heading">Egyetemi Kiadványok & Publikációk</h3>
         
         <div className="cards-row-2">
-          
           {/* 1. Kártya: Absztrakt */}
           <div className="portfolio-card badge-blue">
             <div className="card-content">
@@ -205,11 +204,12 @@ export default function PresentPage() {
               </a>
             </div>
           </div>
+          
 
           {/* ÚJ 3. KÁRTYA: EKKE Példatár és Képletgyűjtemény (Szakdolgozat) */}
           <div className="portfolio-card badge-teal">
             <div className="card-content">
-              <span className="card-badge">Szakdolgozat</span>
+              <span className="card-badge">Egyetemi e-jegyzet</span>
               <h4 className="card-title">A megújuló energiaforrások matematikája: képletgyűjtemény és példatár</h4>
               <p className="card-institution">Eszterházy Károly Katolikus Egyetem</p>
               <p className="card-description">
@@ -219,16 +219,17 @@ export default function PresentPage() {
             </div>{/* Itt a két gomb egymás alatt a flex-col segítségével */}
             <div className="card-action btn-stack-vertical">
               <a 
-                href="https://uni-eszterhazy.hu/api/media/file/df0a711981ff53773281732d1afc61b57a3490d0" 
+                href="https://dbcteiabfokprbmhrhef.supabase.co/storage/v1/object/public/egyetemi_anyagok/E-jegyzet.pdf" 
                 className="btn-portfolio btn-teal"
+                download="PD-MJ-OTI_Megujulo_Energia_Peldatar.pdf"
                 target="_blank" 
                 rel="noopener noreferrer"
                 style={{ marginBottom: '8px' }}
               >
-                Szakdolgozat megtekintése
+                E-jegyzet megtekintése
               </a>
              {/*} <a 
-                href="https://uni-eszterhazy.hu/matinf/m/e-jegyzet/tamop-e-jegyzetek-75/e-jegyzetek-matematika-tanaroknak" 
+                href="https://uni-eszterhazy.hu/api/media/file/df0a711981ff53773281732d1afc61b57a3490d0" 
                 className="btn-portfolio btn-dark" 
                 download="Pesak_Dora_Megujulo_Energia_Peldatar.pdf"
                 target="_blank"
@@ -238,6 +239,8 @@ export default function PresentPage() {
               </a>*/}
             </div>
           </div>
+
+
 
         </div>
       </section>

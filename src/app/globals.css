@@ -1293,6 +1293,33 @@ footer {
   --card-game-bg: #ffd700;
 }
 
+
+.felhaszn-irodalom{
+  --main-color:#00634a;
+  --accent-color:#ffd700;
+  background:linear-gradient(#00643a, #efe2c4);
+  --header-bg: #00634a;
+  --header-text: #efe2c4;
+  --main-bg: linear-gradient(to right, #00634a, #efe2c4);
+  --body-bg: linear-gradient(180deg, #0f1c2e, #1e2f4a);
+  --footer-bg: #00634a;        /* lábléc - háttér */
+  --footer-text: #efe2c4;         /* lábléc - szöveg */
+  --button-hover: #8b2a3a;
+  --card-bg: #efe2c4;
+  --card-text: #2a1c1c;
+  --text-main: #2a1c1c; 
+
+
+  --card-border: 3px solid #6b1f2b;
+  --accent: #efe2c4;         /* navsáv - szöveg */
+  --surface: white;
+  --button-bg: #1f2a38;
+  --shadow-soft: rgba(0,0,0,0.08);
+  --font-weight: 500;
+  --line-height: 1.6;
+  --card-game-bg: #ffd700;
+}
+
 /* ===== IGAZÍTÁS =====*/
 
 /* Globális fixek, hogy hasonlítson a régire */

@@ -1,0 +1,67 @@
+{
+  "worldId": "felhaszn-irodalom",
+  "chapters": [
+    {
+      "id": "bevezetes",
+      "title": "A nyelvek",
+      "content": "Betűk-hangok\nItt jön a részletes leírás..."
+    },
+    {
+      "id": "hangtan",
+      "title": "Hangtan",
+      "content": "Hamarosan...",
+      "subchapters": [
+        {
+          "id": "hangtan-bev",
+          "title": "A levegő útja",
+          "content": "A tüdőből kiáramló levegő a légcsövön kersztül, a garatüregben lévő hangszalagokat érintve, a gégefőnél két irányba távozhat: az orrüregen, vagy a szájüregen át."
+        },
+        {
+          "id": "hangszalag",
+          "title": "Hangszalak",
+          "content": "Hamarosan..."
+        },
+        {
+          "id": "orr",
+          "title": "Orrüreg",
+          "content": "Hamarosan..."
+        },
+        {
+          "id": "szaj",
+          "title": "Szájüreg",
+          "content": "Hamarosan..."
+        },
+        {
+          "id": "mgh",
+          "title": "Magánhangzók",
+          "content": "Hamarosan..."
+        },
+        {
+          "id": "msh",
+          "title": "Mássalhangzók",
+          "content": "Hamarosan..."
+        },
+        {
+          "id": "hangtorveny",
+          "title": "Hangtörvények",
+          "content": "A hangok egymásra hatása..."
+        }
+      ]
+    },
+    {
+      "id": "alaktan",
+      "title": "Alaktan",
+      "content": "Hamarosan..."
+    },
+    {
+      "id": "szófajtan",
+      "title": "Szófajtan",
+      "content": "Hamarosan..."
+    },
+    {
+      "id": "mondattan",
+      "title": "Mondattan",
+      "content": "Hamarosan..."
+    }
+  ]
+}
