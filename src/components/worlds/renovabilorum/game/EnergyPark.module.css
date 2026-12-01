@@ -1,0 +1,277 @@
+/*src/components/worlds/renovabilorum/game/EnergyPark.module.css*/
+.energyPark {
+  position: relative;
+
+  width: 100%;
+  aspect-ratio: 1536 / 1024;
+
+  background-image: url("/images/worlds/renovabilorum/map.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+
+  overflow: hidden;
+}
+
+/* --------------------------------
+   ENERGIAFORRÁSOK FELIRATAI
+-------------------------------- */
+
+.energyLabels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.hotspot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+
+  /* Láthatatlan kattintható felület */
+  width: 14%;
+  height: 7%;
+  padding: 0;
+
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+
+  cursor: pointer;
+  pointer-events: auto;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* Finom visszajelzés, ha fölé viszed az egeret (ha nem kell, ezt is törölheted) */
+.hotspot:hover {
+  background: rgba(255, 255, 255, 0.14);
+  transform: translate(-50%, -50%) scale(1.03);
+}
+
+.hotspot:focus-visible {
+  outline: 3px solid #f4d27c;
+  outline-offset: 2px;
+}
+
+.selected {
+  background: rgba(255, 226, 160, 0.22);
+}
+
+/* --------------------------------
+   AZ ÖT ENERGIAFORRÁS POZÍCIÓJA
+   Ezeket a koordinátákat még
+   pontosítani fogjuk a térképen.
+-------------------------------- */
+
+.bioenergia {
+  left: 21%;
+  top: 62%;
+}
+
+.geotermikus {
+  left: 68%;
+  top: 56%;
+}
+
+.napenergia {
+  left: 22%;
+  top: 34%;
+}
+
+.szelenergia {
+  left: 61%;
+  top: 28%;
+}
+
+.vizenergia {
+  left: 91%;
+  top: 35%;
+}
+
+/* --------------------------------
+   FOGASKERÉK ÉS KÉRDŐJEL (LÁTHATATLAN ZÓNÁK)
+-------------------------------- */
+
+.utilityButtons {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.utilityButton {
+  position: absolute;
+  transform: translate(-50%, -50%);
+
+  width: 5%;
+  height: 7.5%;
+  padding: 0;
+
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+
+  cursor: pointer;
+  pointer-events: auto;
+
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.utilityButton:hover {
+  background: rgba(255, 255, 255, 0.16);
+  transform: translate(-50%, -50%) scale(1.05);
+}
+
+.utilityButton:focus-visible {
+  outline: 3px solid #f4d27c;
+  outline-offset: 2px;
+}
+
+.activeUtility {
+  background: rgba(255, 226, 160, 0.24);
+}
+
+/* Ezeket a koordinátákat a képbe égetett ikonokhoz igazítsd */
+.settingsButton {
+  left: 90.5%;
+  top: 5.6%;
+}
+
+.helpButton {
+  left: 96.4%;
+  top: 5.6%;
+}
+
+/* --------------------------------
+   VISSZA GOMB (JOBB ALSÓ SAROK)
+-------------------------------- */
+
+.backButton {
+  position: absolute;
+  right: 2.5%;
+  bottom: 3%;
+  z-index: 5;
+
+  padding: 7px 15px;
+
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 6px;
+
+  background: rgba(25, 45, 35, 0.82);
+  color: #fff;
+
+  font-family: Georgia, serif;
+  font-size: clamp(11px, 1.1vw, 16px);
+  font-weight: bold;
+  letter-spacing: 0.3px;
+
+  white-space: nowrap;
+  cursor: pointer;
+
+  box-shadow: 0 2px 7px rgba(0, 0, 0, 0.35);
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.backButton:hover {
+  background: rgba(45, 85, 55, 0.96);
+  transform: scale(1.07);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+.backButton:focus-visible {
+  outline: 3px solid #f4d27c;
+  outline-offset: 3px;
+}
+
+/* --------------------------------
+   IDEIGLENES SÚGÓ / BEÁLLÍTÁS PANEL
+-------------------------------- */
+
+.utilityPanel {
+  position: absolute;
+  top: 10%;
+  right: 2.5%;
+
+  z-index: 10;
+
+  width: min(300px, 45%);
+  max-height: 82%;
+  overflow-y: auto;
+  padding: 24px 18px 18px;
+
+  border: 2px solid #a9874d;
+  border-radius: 10px;
+
+  background: #f5edda;
+  color: #44331f;
+
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.4);
+}
+
+.utilityPanel h3 {
+  margin: 0 0 10px;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+.utilityPanel p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.utilityPanelClose {
+  position: absolute;
+  top: 4px;
+  right: 8px;
+
+  border: none;
+  background: transparent;
+  color: #44331f;
+
+  font-size: 23px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* --------------------------------
+   KISEBB KÉPERNYŐK
+-------------------------------- */
+
+@media (max-width: 600px) {
+  .utilityPanel {
+    width: 58%;
+    max-height: 84%;
+    padding: 16px 10px 10px;
+    border-radius: 8px;
+  }
+
+  .utilityPanel h3 {
+    font-size: 13px;
+    margin-bottom: 5px;
+  }
+
+  .utilityPanel p {
+    font-size: 10.5px;
+    line-height: 1.35;
+  }
+
+  .utilityPanelClose {
+    top: 2px;
+    right: 5px;
+    font-size: 17px;
+  }
+
+  .backButton {
+    padding: 5px 10px;
+    font-size: 10px;
+  }
+}

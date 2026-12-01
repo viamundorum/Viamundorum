@@ -1,0 +1,322 @@
+/*src/components/worlds/renovabilorum/game/EnergyModal.module.css*/
+
+/* --------------------------------
+   HÁTTÉR ÉS KÖZPONTI ABLAK
+-------------------------------- */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  background: rgba(8, 15, 25, 0.72);
+  backdrop-filter: blur(4px);
+  overflow-y: auto;
+}
+
+.modal {
+  position: relative;
+
+  width: min(850px, 94vw);
+  max-height: 88dvh;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 34px 28px 24px;
+
+  border: 3px solid #a9874d;
+  border-radius: 16px;
+
+  background: #f5edda;
+
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.45),
+    inset 0 0 0 3px #e0cfaa;
+
+  animation: modalAppear 0.2s ease-out;
+}
+
+@keyframes modalAppear {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* --------------------------------
+   BEZÁRÓ GOMB – PIROS NÉGYZET
+-------------------------------- */
+
+.closeButton {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+
+  border: 2px solid #f5edda;
+  border-radius: 5px;
+
+  background: #c62828;
+  color: #fff;
+
+  font-family: Arial, sans-serif;
+  font-size: 30px;
+  font-weight: bold;
+  line-height: 1;
+
+  cursor: pointer;
+  z-index: 3;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.closeButton:hover {
+  background: #991b1b;
+  transform: scale(1.06);
+}
+
+.closeButton:focus-visible {
+  outline: 3px solid #e6bd68;
+  outline-offset: 3px;
+}
+
+/* --------------------------------
+   CÍM
+-------------------------------- */
+
+.title {
+  margin: 0 0 18px;
+  padding-right: 36px;
+
+  color: #44331f;
+
+  font-family: Georgia, serif;
+  font-size: clamp(20px, 3vw, 30px);
+  font-weight: bold;
+
+  letter-spacing: 1.5px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* --------------------------------
+   FÜLEK
+-------------------------------- */
+
+.tabs {
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+
+  padding-left: 12px;
+  flex-shrink: 0;
+
+  border-bottom: 3px solid #a9874d;
+}
+
+.tab {
+  position: relative;
+
+  flex: 1;
+  min-height: 42px;
+
+  padding: 9px 10px;
+
+  border: 2px solid #b99b68;
+  border-bottom: none;
+  border-radius: 12px 12px 0 0;
+
+  background: #dfd0b1;
+  color: #51412c;
+
+  font-family: Georgia, serif;
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: background 0.2s ease;
+}
+
+.tab:hover {
+  background: #eee2c9;
+}
+
+.activeTab {
+  z-index: 1;
+
+  margin-bottom: -3px;
+  padding-bottom: 12px;
+
+  border-bottom: 3px solid #fffaf0;
+
+  background: #fffaf0;
+  color: #2e2519;
+
+  font-weight: bold;
+}
+
+.tab:focus-visible {
+  outline: 3px solid #d5aa5c;
+  outline-offset: 2px;
+}
+
+/* --------------------------------
+   SZÖVEGES TARTALOM
+-------------------------------- */
+
+.content {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+
+  padding: 20px 24px;
+
+  border: 2px solid #a9874d;
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+
+  background: #fffaf0;
+  color: #332b20;
+
+  font-family: Georgia, serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.content h3 {
+  margin-top: 0;
+  color: #594326;
+}
+
+.content p {
+  margin: 0 0 14px;
+}
+
+.content ul,
+.content ol {
+  padding-left: 24px;
+}
+
+.content li {
+  margin-bottom: 7px;
+}
+
+.content:focus-visible {
+  outline: 2px solid #a9874d;
+  outline-offset: -4px;
+}
+
+/* --------------------------------
+   MOBILNÉZET (KESKENY KÉPERNYŐ)
+-------------------------------- */
+
+@media (max-width: 600px) {
+  .overlay {
+    padding: 8px;
+  }
+
+  .modal {
+    width: 100%;
+    max-height: 92dvh;
+
+    padding: 28px 10px 12px;
+  }
+
+  .closeButton {
+    width: 34px;
+    height: 34px;
+    font-size: 24px;
+  }
+
+  .title {
+    font-size: 19px;
+    margin-bottom: 12px;
+    padding-right: 28px;
+  }
+
+  .tabs {
+    gap: 2px;
+    padding-left: 0;
+  }
+
+  .tab {
+    min-width: 0;
+    min-height: 36px;
+    padding: 7px 4px;
+    font-size: 12px;
+    border-radius: 9px 9px 0 0;
+    overflow-wrap: anywhere;
+  }
+
+  .content {
+    padding: 12px 14px;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+}
+
+/* --------------------------------
+   ALACSONY / FEKVŐ MOBILNÉZET
+-------------------------------- */
+
+@media (max-height: 500px) {
+  .overlay {
+    padding: 6px;
+  }
+
+  .modal {
+    width: min(850px, 96vw);
+    max-height: 95dvh;
+    padding: 14px 16px 12px;
+  }
+
+  .closeButton {
+    width: 32px;
+    height: 32px;
+    font-size: 22px;
+  }
+
+  .title {
+    font-size: 17px;
+    margin-bottom: 8px;
+    padding-right: 30px;
+  }
+
+  .tab {
+    min-height: 32px;
+    padding: 5px 6px;
+    font-size: 12px;
+  }
+
+  .activeTab {
+    padding-bottom: 8px;
+  }
+
+  .content {
+    padding: 10px 14px;
+    font-size: 13.5px;
+    line-height: 1.5;
+  }
+}

@@ -3,6 +3,7 @@
 
 import Link from "next/link";
 import { useState, useEffect } from 'react';
+import EnergyPark from '@/components/worlds/renovabilorum/game/EnergyPark';
 
 export default function JatekClientContent({ id, world, lessonData }) {
   // Megtartjuk az activeChapter állapotot, amit később a kvízeknél/játékoknál használhatsz
@@ -35,11 +36,22 @@ export default function JatekClientContent({ id, world, lessonData }) {
     }
   }, [world, id]);
 
-  return (
-    <section className="intro">
-      <h1>Játék - Fejlesztés alatt...</h1>
-      <br />
-      <p>Próbáld ki magad: 👉<Link href="https://viamundi-demo.netlify.app"> Demo oldal</Link></p>
-    </section>
-  );
+ return (
+  <>
+    {id === 'via-renovabilorum' ? (
+      <EnergyPark />
+    ) : (
+      <section className="intro">
+        <h1>Játék - Fejlesztés alatt...</h1>
+        <br />
+        <p>
+          Próbáld ki magad: 👉
+          <Link href="https://viamundi-demo.netlify.app">
+            Demo oldal
+          </Link>
+        </p>
+      </section>
+    )}
+  </>
+);
 }

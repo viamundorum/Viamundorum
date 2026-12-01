@@ -9,39 +9,114 @@
     {
       "id": "bio",
       "title": "Bioenergia",
-      "content": "A bioenergia a növények, állati hulladékok és egyéb szerves anyagok elégetésével vagy biológiai lebontásával előállított energiaforma. \nEz az egyik legrégebbi energiatermelési módszer, amelyet már az emberiség kezdetétől fogva használnak. \nA bioenergia forrásai közé tartoznak a mezőgazdasági hulladékok, faapríték, trágya, kommunális szerves hulladék és energiaültetvények."
+      "content": "A bioenergia a növények, állati hulladékok és egyéb szerves anyagok elégetésével vagy biológiai lebontásával előállított energiaforma. \nEz az egyik legrégebbi energiatermelési módszer, amelyet már az emberiség kezdetétől fogva használnak. \nA bioenergia forrásai közé tartoznak a mezőgazdasági hulladékok, faapríték, trágya, kommunális szerves hulladék és energiaültetvények.",
+      "subsubchapters": [
+        {
+          "id": "bio-tipusok",
+          "title": "Típusai",
+          "content": "• Szilárd bioenergia (biomassza): Tűzifa, pellet, faapríték vagy egyéb növényi hulladék elégetése hőtermelés céljából.\n\n• Folyékony bioenergia (bioüzemanyagok): \n- Bioetanol: Kukoricából, cukornádból vagy egyéb növényi alapanyagokból előállított alkohol, amelyet benzin helyettesítésére vagy keverésére használnak.\n- Biodízel: Növényi olajokból és állati zsírokból készült üzemanyag, amely dízelmotorokban alkalmazható.\n\n• Gáz halmazállapotú bioenergia (biogáz): Szerves hulladék anaerob lebontásával keletkező metángáz. A metángáz használható villamos energia termelésére vagy fűtési célokra."
+        },
+        {
+          "id": "bio-elonyei",
+          "title": "Előnyei",
+          "content": "• Megújuló és fenntartható – Az erdők és növények megfelelő kezelése esetén a bioenergia folyamatosan pótolható.\n\n• Hulladékhasznosítás – Csökkenti a mezőgazdasági és kommunális hulladékok mennyiségét.\n\n• Alacsony szén-dioxid-kibocsátás – A növények fotoszintézis révén megkötik a szén-dioxidot, így az elégetés során keletkező CO₂ mennyisége kisebb, mint a fosszilis tüzelőanyagok esetében."
+        },
+        {
+          "id": "bio-hatranyai",
+          "title": "Hátrányai",
+          "content": "• Levegőszennyezés – Az égetés során szállópor, szén-monoxid és egyéb szennyező anyagok keletkezhetnek.\n\n• Nagy földterületigény – Az energiaültetvények termesztése versenyhelyzetet teremthet az élelmiszertermeléssel.\n\n• Alacsonyabb energiasűrűség – A bioenergia energiatartalma alacsonyabb a fosszilis tüzelőanyagokhoz képest, így nagyobb mennyiség szükséges azonos energiamennyiség előállításához."
+        }
+      ]
     },
     {
       "id": "geo",
       "title": "Geotermikus energia",
-      "content": "A geotermikus energia a Föld belső hőjéből származik, amely a bolygó keletkezése óta felhalmozódott hőenergia, illetve a radioaktív bomlás következtében folyamatosan termelődik. \nEz az energiaforrás hosszú távon fenntartható, és számos alkalmazási lehetőséget kínál, különösen olyan területeken, ahol a geológiai adottságok kedvezőek."
+      "content": "A geotermikus energia a Föld belső hőjéből származik, amely a bolygó keletkezése óta felhalmozódott hőenergia, illetve a radioaktív bomlás következtében folyamatosan termelődik. \nEz az energiaforrás hosszú távon fenntartható, és számos alkalmazási lehetőséget kínál, különösen olyan területeken, ahol a geológiai adottságok kedvezőek.",
+      "subsubchapters": [
+        {
+          "id": "geo-tipusok",
+          "title": "Típusai",
+          "content": "„A villamosenergia termelés technológiáját alapvetően befolyásolja a geotermikus fluidum entalpiája. Hőmérsékletük alapján megkülönböztetünk alacsony, közepes és magas entalpiájú termálvizet.” A Magyar Geotermális Egyesület (MGtE) szerint a geotermikus fluidumokat hőmérsékletük alapján az alábbi kategóriákba sorolják:\n\n• Alacsony hőmérsékletű geotermikus energia\n- 90–125 °C-os termálvizek, amelyeket fűtési célokra vagy fürdőkben használnak.\n- Magyarországon is elterjedt, különösen a termálfürdők és mezőgazdasági üvegházak fűtésére.\n\n• Közepes hőmérsékletű geotermikus energia\n- 125–150 °C-os hőmérsékletű forrásokat hőcserélők és turbinák segítségével használnak.\n- Ipari és távfűtési rendszerekben alkalmazzák.\n\n• Magas hőmérsékletű geotermikus energia\n- 150–225 °C-os hőmérsékletű vízgőz vagy forró víz felhasználásával villamos energiát termelnek geotermikus erőművekben.\n- Leggyakrabban vulkanikus területeken található meg (pl. Izland, Japán, az USA nyugati államai).\n\n• Hőszivattyús rendszerek\n- A talajhőmérsékletet (kb. 10–15 °C) hasznosítják fűtési és hűtési célokra hőszivattyúk segítségével.\n- Lakossági és ipari létesítmények energiahatékony fűtésére is alkalmas."
+        },
+        {
+          "id": "geo-elonyei",
+          "title": "Előnyei",
+          "content": "• Környezetbarát – Nem termel szén-dioxidot vagy más káros anyagokat.\n\n• Folyamatosan elérhető – Nem függ az időjárástól, így állandó energiaforrás.\n\n• Hosszú távon gazdaságos – A működési költségek alacsonyak, miután a rendszerek kiépültek."
+        },
+        {
+          "id": "geo-hatranyai",
+          "title": "Hátrányai",
+          "content": "• Magas beruházási költségek – A fúrás és az infrastruktúra kiépítése drága.\n\n• Földrajzi korlátok – Nem minden régióban elérhető megfelelő hőmérsékletű geotermikus forrás.\n\n• Talajsüllyedés és földrengésveszély – A mélyfúrások földtani hatásokat idézhetnek elő."
+        }
+      ]
     },
     {
       "id": "nap",
       "title": "Napenergia",
-      "content": "A napenergia a Napból érkező elektromágneses sugárzás formájában elérhető energia, amelyet különféle technológiák segítségével villamos és hőenergiává lehet alakítani. \nEz az egyik legnagyobb potenciállal rendelkező megújuló energiaforrás, mivel a Földre érkező napsugárzás mennyisége messze meghaladja az emberiség éves energiaigényét."
+      "content": "A napenergia a Napból érkező elektromágneses sugárzás formájában elérhető energia, amelyet különféle technológiák segítségével villamos és hőenergiává lehet alakítani. \nEz az egyik legnagyobb potenciállal rendelkező megújuló energiaforrás, mivel a Földre érkező napsugárzás mennyisége messze meghaladja az emberiség éves energiaigényét.",
+      "subsubchapters": [
+        {
+          "id": "nap-tipusok",
+          "title": "Típusai",
+          "content": "• Fotovoltaikus (PV) rendszerek\n- A napsugárzást közvetlenül villamos energiává alakítják félvezető anyagokat tartalmazó napelemek segítségével.\n- Legelterjedtebb formája a lakossági és ipari napelemes rendszerek.\n\n• Napkollektoros rendszerek\n- A Nap hőenergiáját használják fel melegvíz előállítására vagy fűtésre.\n- Jellemzően háztartásokban, medencék fűtésére vagy távfűtési rendszerekben alkalmazzák.\n\n• Naphőerőművek\n- A napenergiát tükrök segítségével koncentrálják egy központi pontba, ahol hőenergiává alakul, majd ezt turbinák hajtására használják.\n- Elsősorban nagy léptékű, közüzemi villamosenergia-termelésre alkalmas technológia."
+        },
+        {
+          "id": "nap-elonyei",
+          "title": "Előnyei",
+          "content": "• Korlátlan és ingyenes energiaforrás – A Napból érkező energia gyakorlatilag végtelen, és használata nem jár közvetlen költségekkel.\n\n• Környezetbarát – Nem bocsát ki szén-dioxidot vagy más szennyező anyagot működés közben.\n\n• Decentralizált energiaellátás – Lakossági rendszerek révén csökkenthető az energiahálózattól való függés."
+        },
+        {
+          "id": "nap-hatranyai",
+          "title": "Hátrányai",
+          "content": "• Időjárás- és napszakfüggő termelés – Az energiatermelés csak napsütéses időben lehetséges, éjszaka és felhős időben korlátozott.\n\n• Energiatárolási igény – A termelés és fogyasztás időbeli eltérése miatt akkumulátorokra vagy hálózati kiegyenlítésre van szükség.\n\n• Magas kezdeti beruházási költség – Bár hosszú távon megtérül, a napelemes rendszerek telepítése jelentős kiadással járhat."
+        }
+      ]
     },
     {
       "id": "szel",
       "title": "Szélenergia",
-      "content": "A szélenergia a légmozgások — vagyis a szél – mozgási energiáját hasznosítja. A szelet a Föld légkörének felmelegedése, a felszín különböző hőkapacitása és a Föld forgása idézi elő — vagyis a Napból származó energia közvetett formája. \nA szélenergia átalakítása villamos energiává szélturbinák segítségével történik."
+      "content": "A szélenergia a légmozgások — vagyis a szél – mozgási energiáját hasznosítja. A szelet a Föld légkörének felmelegedése, a felszín különböző hőkapacitása és a Föld forgása idézi elő — vagyis a Napból származó energia közvetett formája. \nA szélenergia átalakítása villamos energiává szélturbinák segítségével történik.",
+      "subsubchapters": [
+        {
+          "id": "szel-tipusok",
+          "title": "Típusai",
+          "content": "A szélturbinák a szél mozgási energiáját mechanikai energiává, majd generátor segítségével villamos energiává alakítják. A lapátokat a szél megforgatja, ez meghajtja a generátort, ami áramot termel. A turbinák lehetnek:\n\n• Szárazföldi szélerőművek: általában mezőgazdasági területeken, dombokon vagy síkságokon telepítik őket.\n\n• Tengeri szélerőművek: a tengerbe telepített turbinák, ahol a szél egyenletesebb és erősebb, így nagyobb hatékonyság érhető el."
+        },
+        {
+          "id": "szel-elonyei",
+          "title": "Előnyei",
+          "content": "• Megújuló és tiszta energiaforrás – A szélenergia termelése során nincs szén-dioxid-kibocsátás vagy légszennyezés.\n\n• Alacsony üzemeltetési költségek – A telepítés után a karbantartási költségek viszonylag alacsonyak.\n\n• Gyors technológiai fejlődés – A szélturbinák egyre hatékonyabbak és gazdaságosabbak."
+        },
+        {
+          "id": "szel-hatranyai",
+          "title": "Hátrányai",
+          "content": "• Időjárás- és helyfüggő termelés – A szél nem fúj mindig, így az áramtermelés ingadozó.\n\n• Tájképi és zajterhelés – A turbinák látványa és zaja egyes területeken vitákat vált ki, különösen lakóövezetek közelében\n\n• Veszély a madárvilágra – Bizonyos esetekben a turbinák madarakra és denevérekre veszélyesek lehetnek."
+        }
+      ]
     },
     {
       "id": "viz",
       "title": "Vízenergia",
-      "content": "A vízenergia a Föld egyik legősibb és legmegbízhatóbb megújuló energiaforrása, amely a víz mozgási energiáját alakítja át villamos energiává vagy mechanikai munkává. \nAz energiatermelés alapja a víz körforgása, amelyet a Nap hajt: a víz elpárolog, felhőkké alakul, majd csapadék formájában visszakerül a felszínre, ahol folyókba, tavakba és tengerekbe áramlik."
+      "content": "A vízenergia a Föld egyik legősibb és legmegbízhatóbb megújuló energiaforrása, amely a víz mozgási energiáját alakítja át villamos energiává vagy mechanikai munkává. \nAz energiatermelés alapja a víz körforgása, amelyet a Nap hajt: a víz elpárolog, felhőkké alakul, majd csapadék formájában visszakerül a felszínre, ahol folyókba, tavakba és tengerekbe áramlik.",
+      "subsubchapters": [
+        {
+          "id": "viz-tipusok",
+          "title": "Típusai",
+          "content": "A vízenergia többféle módon hasznosítható, attól függően, hogy milyen víztömegek mozgását használjuk ki:\n\n• Folyóvízi erőművek: A folyók természetes áramlását kihasználva termelnek villamos energiát. Ezek lehetnek kisebb méretűek (például kis vízerőművek), vagy nagyobb duzzasztógátakkal kombinált rendszerek.\n\n• Tározós vízerőművek: Egy mesterséges tározó segítségével szabályozható az energiatermelés, így az igényeknek megfelelően növelhető vagy csökkenthető a termelés.\n\n• Szivattyús energiatározók: Ezek speciális rendszerek, amelyek a felesleges energiát felhasználva vizet szivattyúznak egy magasabb tározóba, majd amikor szükség van rá, a vizet visszaengedik, és energiát termelnek vele.\n\n• Árapály- és hullámenergia: A tengerek és óceánok vízmozgását hasznosítják. Az árapályerőművek a dagály és az apály közötti szintkülönbséget, míg a hullámenergia-rendszerek a tenger hullámainak mozgási energiáját alakítják át villamos energiává."
+        },
+        {
+          "id": "viz-elonyei",
+          "title": "Előnyei",
+          "content": "• Megújuló forrás – Soha nem fogy el, mert a víz természetes körforgásán alapul.\n\n• Nincs károsanyag-kibocsátás – A működés közben nem termel szén-dioxidot vagy üvegházhatású gázokat.\n\n• Rugalmasság – A vízerőművek gyorsan beindíthatók és a kereslethez igazíthatók.\n\n• Alacsony üzemeltetés – Olcsó fenntartás a drága kezdeti építés után."
+        },
+        {
+          "id": "viz-hatranyai",
+          "title": "Hátrányai",
+          "content": "• Magas építési költség – A gátak és erőművek megépítése sok időbe telik és rengeteg pénzbe kerül.\n\n• Környezetrombolás – A víztározók elárasztják a környező földeket, és megváltoztatják az élőhelyeket.\n\n• Ökológiai akadály – Meggátolja a halak vonulását és elrontja a folyók természetes mozgását."
+        }
+      ]
     }
       ]
-    },
-    {
-      "id": "elony",
-      "title": "Előnyök",
-      "content": "Hamarosan..."
-    },
-    {
-      "id": "hatrany",
-      "title": "Hátárnyok",
-      "content": "Hamarosan..."
     }
 
   ]
